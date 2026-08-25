@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahma 🤭</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #ffe6f0;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    .message {
+      text-align: center;
+      animation: pop 0.8s ease;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin: 0;
+    }
+
+    .heart {
+      font-size: 70px;
+      animation: heartbeat 1s infinite;
+    }
+
+    @keyframes pop {
+      from {
+        transform: scale(0);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes heartbeat {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.25);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="message">
+    <div class="heart">❤️</div>
+    <h1>Rahma is dirt 🤓🤭</h1>
+    <p>😂😂😂</p>
+  </div>
+
+</body>
+</html>
